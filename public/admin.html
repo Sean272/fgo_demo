@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>后台配置 - FGO 抽卡器</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand__title">后台配置</div>
+        <div class="brand__subtitle">编辑卡池：图片文件名 + 概率</div>
+      </div>
+      <nav class="topbar__nav">
+        <a class="link" href="/">返回抽卡</a>
+      </nav>
+    </header>
+
+    <main class="admin">
+      <section class="panel panel--wide">
+        <div class="panel__title">卡池基础信息</div>
+        <div class="form">
+          <label class="field">
+            <span class="field__label">卡池名称</span>
+            <input id="poolName" class="input" placeholder="例如：常驻卡池" />
+          </label>
+          <label class="field">
+            <span class="field__label">十连价格（可选）</span>
+            <input id="tenPullPrice" class="input" type="number" min="0" step="1" />
+          </label>
+        </div>
+      </section>
+
+      <section class="panel panel--wide">
+        <div class="panel__title">稀有度概率（rarities）</div>
+        <div class="panel__hint">概率之和必须为 1。稀有度从上到下默认“更稀有”。</div>
+        <div id="rarityTable" class="table"></div>
+        <div class="panel__actions">
+          <button id="addRarity" class="btn btn--ghost">新增稀有度</button>
+        </div>
+      </section>
+
+      <section class="panel panel--wide">
+        <div class="panel__title">卡列表（cards）</div>
+        <div class="panel__hint">`image` 填 `public/cards/` 下的文件名，例如 `okita.png`。</div>
+        <div id="cardTable" class="table"></div>
+        <div class="panel__actions">
+          <button id="addCard" class="btn btn--ghost">新增卡</button>
+        </div>
+      </section>
+
+      <section class="panel panel--wide">
+        <div class="panel__title">保底（可选）</div>
+        <div class="form">
+          <label class="field field--row">
+            <input id="guaranteeEnabled" type="checkbox" />
+            <span class="field__label">十连至少出一个指定稀有度</span>
+          </label>
+          <label class="field">
+            <span class="field__label">最低稀有度 rarityId</span>
+            <input id="guaranteeRarityId" class="input" placeholder="例如：sr" />
+          </label>
+        </div>
+      </section>
+
+      <section class="panel panel--wide">
+        <div class="panel__actions panel__actions--spread">
+          <div id="status" class="status"></div>
+          <div class="panel__actions">
+            <button id="reload" class="btn btn--ghost">重新加载</button>
+            <button id="save" class="btn btn--primary">保存配置</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/admin.js"></script>
+  </body>
+</html>

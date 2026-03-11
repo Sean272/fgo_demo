@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121526"/>
+      <stop offset="1" stop-color="#050612"/>
+    </linearGradient>
+    <radialGradient id="r" cx="50%" cy="35%" r="60%">
+      <stop offset="0" stop-color="#c38c5a" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#g)"/>
+  <rect width="900" height="1200" fill="url(#r)"/>
+  <g fill="none" stroke="#c38c5a" stroke-opacity=".95">
+    <rect x="36" y="36" width="828" height="1128" rx="34" stroke-width="10"/>
+    <rect x="70" y="70" width="760" height="1060" rx="28" stroke-width="2" stroke-opacity=".55"/>
+  </g>
+  <text x="50%" y="66%" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial" font-size="54" fill="#eaf0ff" fill-opacity=".92" font-weight="800" letter-spacing="6">R :‹</text>
+  <text x="50%" y="90%" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial" font-size="30" fill="#c38c5a" fill-opacity=".95" font-weight="800"></text>
+</svg>

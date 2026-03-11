@@ -1,0 +1,52 @@
+{
+  "poolName": "示例卡池",
+  "currencyName": "圣晶石",
+  "tenPullPrice": 30,
+  "rarities": [
+    {
+      "id": "ssr",
+      "label": "★★★★★",
+      "probability": 0.01,
+      "frame": "gold"
+    },
+    {
+      "id": "sr",
+      "label": "★★★★",
+      "probability": 0.03,
+      "frame": "silver"
+    },
+    {
+      "id": "r",
+      "label": "★★★",
+      "probability": 0.96,
+      "frame": "bronze"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ssr_1",
+      "name": "贝儿",
+      "rarityId": "ssr",
+      "image": "lingnabeier.jpeg",
+      "weight": 1
+    },
+    {
+      "id": "sr_1",
+      "name": "失败",
+      "rarityId": "sr",
+      "image": "shibai.png",
+      "weight": 1
+    },
+    {
+      "id": "r_1",
+      "name": "惩罚",
+      "rarityId": "r",
+      "image": "惩罚.png",
+      "weight": 1
+    }
+  ],
+  "guarantee": {
+    "enabled": true,
+    "tenPullAtLeastRarityId": "ssr"
+  }
+}
